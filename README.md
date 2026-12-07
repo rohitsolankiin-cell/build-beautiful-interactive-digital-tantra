@@ -1,2 +1,3 @@
-# build-beautiful-interactive-digital-tantra
-Built with ML AI Code
+# My workspace
+
+Built with ML AI Code.
